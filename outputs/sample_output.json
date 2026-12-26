@@ -1,0 +1,51 @@
+[{
+    "complaint": "The packaging machine continuously restarts whenever the power voltage drops.",
+    "category": "Electrical",
+    "priority": "Medium"
+},
+{
+    "complaint": "There is a burning smell coming from the electrical control panel, but the machine is still running.",
+    "category": "Electrical",
+    "priority": "High"
+},
+{
+    "complaint": "The control cabinet circuit breaker trips randomly during the afternoon shift.",
+    "category": "Electrical",
+    "priority": "Medium"
+},
+{
+    "complaint": "The drive chain on the assembly line has snapped, and the entire production line has stopped.",
+    "category": "Mechanical",
+    "priority": "High"
+},
+{
+    "complaint": "The pressure sensor displays fluctuating values even though the system pressure remains constant.",
+    "category": "Sensor",
+    "priority": "Medium"
+},
+{
+    "complaint": "The filling machine operates abnormally for a few seconds and then returns to normal.",
+    "category": "Unknown",
+    "priority": "Medium"
+},
+{
+    "complaint": "The machine is making a loud noise, and its speed is fluctuating.",
+    "category": "Unknown",
+    "priority": "Medium"
+},
+{
+    "complaint": "The reported complaint is unspecified.",
+    "category": "Unknown",
+    "priority": "Medium"
+},
+{
+    "complaint": "The conveyor roller is vibrating heavily, and the temperature sensor is reporting incorrect readings.",
+    "category": "Unknown",
+    "priority": "Medium"
+},
+{
+    "complaint": "The paint on the outer cover of the conveyor machine is slightly scratched, but the machine is operating normally.",
+    "category": "Unknown",
+    "priority": "Low"
+}
+]
